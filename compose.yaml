@@ -1,0 +1,11 @@
+services:
+  dashboard:
+    build: .
+    env_file: .env
+    ports:
+      - '127.0.0.1:8088:8088'
+    volumes:
+      - dashboard-data:/app/data
+    restart: unless-stopped
+volumes:
+  dashboard-data:

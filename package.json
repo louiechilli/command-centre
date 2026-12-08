@@ -1,0 +1,1 @@
+{"name":"personal-command-centre","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","start":"node server.js"},"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","framer-motion":"^11.18.2","hls.js":"^1.5.20","express":"^4.21.2","dotenv":"^16.4.7","vite":"^6.0.0"}}
