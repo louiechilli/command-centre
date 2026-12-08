@@ -6,6 +6,7 @@ services:
       - '127.0.0.1:8088:8088'
     volumes:
       - dashboard-data:/app/data
+      - ./public/sounds:/app/dist/sounds:ro
     restart: unless-stopped
 volumes:
   dashboard-data:
